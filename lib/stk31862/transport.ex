@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Ben Youngblood
+#
+# SPDX-License-Identifier: Apache-2.0
+
 defmodule STK31862.Transport do
   @moduledoc false
   # Just a thin wrapper around the Circuits.I2C module for our convenience.

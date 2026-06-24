@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Ben Youngblood
+#
+# SPDX-License-Identifier: Apache-2.0
+
 defmodule STK31862.CommTest do
   use ExUnit.Case
   alias CircuitsSim.Device.STK31862, as: SimDevice

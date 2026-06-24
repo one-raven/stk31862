@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Ben Youngblood
+
+SPDX-License-Identifier: Apache-2.0
+-->
+
 # STK31862
 
 [![Hex version](https://img.shields.io/hexpm/v/stk31862.svg "Hex version")](https://hex.pm/packages/stk31862)

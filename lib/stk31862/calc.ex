@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Ben Youngblood
+#
+# SPDX-License-Identifier: Apache-2.0
+
 defmodule STK31862.Calc do
   @moduledoc false
   # Conversion between raw counts and lux.

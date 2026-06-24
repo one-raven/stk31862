@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Ben Youngblood
+#
+# SPDX-License-Identifier: Apache-2.0
+
 defmodule CircuitsSim.Device.STK31862 do
   @moduledoc """
   Sensortek STK31862 ambient light sensor simulation.
