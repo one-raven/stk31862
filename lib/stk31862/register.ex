@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Ben Youngblood
+#
+# SPDX-License-Identifier: Apache-2.0
+
 defmodule STK31862.Register do
   @moduledoc false
   # Register addresses and pure bit-field encode/decode helpers for the STK31862.
